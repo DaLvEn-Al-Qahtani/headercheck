@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "headercheck"
+dynamic = ["version"]
+description = "Audit the HTTP security headers of a website and get a graded report."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "DaLvEn-Al-Qahtani" }]
+keywords = ["security", "http", "headers", "csp", "hsts", "appsec"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security",
+    "Environment :: Console",
+]
+
+[project.optional-dependencies]
+truststore = ["truststore>=0.9"]
+
+[project.urls]
+Homepage = "https://github.com/DaLvEn-Al-Qahtani/headercheck"
+
+[project.scripts]
+headercheck = "headercheck.cli:main"
+
+[tool.setuptools]
+packages = ["headercheck"]
+
+[tool.setuptools.dynamic]
+version = { attr = "headercheck.__version__" }
