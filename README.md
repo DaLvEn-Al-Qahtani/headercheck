@@ -33,7 +33,7 @@ pip install git+https://github.com/DaLvEn-Al-Qahtani/headercheck
 pip install "headercheck[truststore] @ git+https://github.com/DaLvEn-Al-Qahtani/headercheck"
 ```
 
-Or run it straight from a clone with `python -m headercheck`. Requires Python 3.8+ and nothing else.
+Or run it straight from a clone with `python -m headercheck`. Requires Python 3.10+ and nothing else.
 
 ## Usage
 
@@ -106,7 +106,7 @@ python -m unittest discover -s tests -v
 **headercheck** أداة سطر أوامر تفحص **الترويسات الأمنية (Security Headers)** لأي موقع، وتشرح كل مشكلة وطريقة حلها، وتعطي الموقع تقييم من **A+** إلى **F**.
 
 - تفحص HSTS وCSP والحماية من Clickjacking وإعدادات الكوكيز وCORS وتسريب أرقام الإصدارات، وغيرها.
-- ما تحتاج أي مكتبات خارجية، بس Python 3.8 أو أحدث.
+- ما تحتاج أي مكتبات خارجية، بس Python 3.10 أو أحدث.
 - تقدر تحلل ترويسات محفوظة بدون اتصال (`--raw`)، وتستخدمها في CI عشان توقف النشر إذا نزل التقييم (`--fail-under`).
 
 ```bash
